@@ -56,6 +56,48 @@ h1 {
   margin-top: 20px;
 }
 
+.side-nav a {
+  width: 140px;
+  max-width: 100%;
+  height: 82px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+  padding: 0;
+
+  background: #918985;
+  border: 1px solid #fff;
+  border-radius: 4px;
+
+  color: #1a1024;
+  text-decoration: none;
+  text-align: center;
+
+  font-family: 'Merriweather', serif;
+  font-size: 0.95em;
+  font-weight: 700;
+}
+
+.side-nav a:hover {
+  opacity: 0.9;
+}
+
+.side-nav a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.side-nav small {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.75em;
+  font-weight: 400;
+}
+
 .thumb-row {
   display: flex;
   flex-direction: column;
@@ -72,7 +114,7 @@ h1 {
 
   cursor: pointer;
   border-radius: 4px;
-  border: 1px solid #555;
+  border: 1px solid #fff;
 }
 
 .main-wrapper {
@@ -85,7 +127,7 @@ h1 {
   max-width: 500px;
   width: 100%;
   border-radius: 6px;
-  border: 2px solid #888;
+  border: 1px solid #fff;
 }
 
 .nav {
@@ -94,7 +136,7 @@ h1 {
   transform: translateY(-50%);
   background: rgba(0,0,0,0.4);
   color: #fff;
-  border: none;
+  border: 1px solid #fff;
   font-size: 2em;
   padding: 5px 10px;
   cursor: pointer;
@@ -124,6 +166,7 @@ h1 {
   padding: 10px 16px;
   background: #2a1a3a;
   color: #fff;
+  border: 1px solid #fff;
   text-decoration: none;
   border-radius: 20px;
   font-size: 0.9em;
@@ -144,7 +187,7 @@ h1 {
   margin: 10px 0;
   padding: 10px;
   background: #1a1024;
-  border: 1px solid #555;
+  border: 1px solid #fff;
   color: #ddd;
   border-radius: 4px;
 }
@@ -156,7 +199,7 @@ h1 {
 .contact button {
   padding: 10px 20px;
   background: #3a2a5a;
-  border: none;
+  border: 1px solid #fff;
   color: #fff;
   cursor: pointer;
   border-radius: 4px;
@@ -174,7 +217,186 @@ h1 {
   color: #aaa;
 }
 
+.about-copy {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: left;
+}
+
+.about-copy p {
+  margin: 0 0 1.15em;
+  color: #ddd;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.about-quote {
+  max-width: 640px;
+  margin: 1.5em auto;
+  color: #ccc;
+  font-size: 0.95em;
+  font-style: italic;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.about-quote cite {
+  display: block;
+  margin-top: 0.35em;
+  color: #aaa;
+  font-size: 0.9em;
+  font-style: normal;
+}
+
 footer {
   margin: 40px 0;
   color: #777;
+}
+
+.site-layout {
+  position: relative;
+  margin-top: 20px;
+}
+
+.side-nav {
+  position: absolute;
+  top: -4px;
+  left: calc(25vw - 221.5px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+}
+
+.content-area {
+  width: 620px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.page-content {
+  padding-top: 20px;
+}
+
+.credit-section {
+  margin: 32px 0 40px;
+  text-align: left;
+}
+
+.credit-section h2 {
+  margin: 0 0 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+  font-size: 1.45rem;
+}
+
+.credit-section h2 i {
+  margin-right: 8px;
+  color: #ccc;
+}
+
+.credit-row {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px 16px;
+  align-items: start;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  text-align: left;
+}
+
+.credit-date {
+  color: #bbb;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+
+.credit-production h3,
+.credit-production p,
+.credit-company {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.credit-production h3 {
+  color: #eee;
+  font-weight: 700;
+}
+
+.credit-production p,
+.credit-company {
+  color: #ccc;
+}
+
+.credits-more {
+  margin: 28px 0 10px;
+  color: #bbb;
+}
+
+.reel-entry {
+  margin: 0 auto 40px;
+}
+
+.video-player {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  aspect-ratio: 16 / 9;
+  margin: 20px auto;
+  overflow: hidden;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  background: #000;
+}
+
+@media (max-width: 960px) {
+  .site-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 0 16px;
+    box-sizing: border-box;
+  }
+
+  .side-nav {
+    position: static;
+    width: 100%;
+    max-width: 440px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-content: center;
+  }
+
+  .content-area {
+    width: 620px;
+    max-width: 100%;
+  }
+
+  .gallery-wrapper {
+    margin-top: 0;
+  }
+
+  .page-content {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .side-nav {
+    max-width: 290px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .credit-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4px 12px;
+  }
+
+  .credit-date {
+    grid-column: 1 / -1;
+  }
 }
